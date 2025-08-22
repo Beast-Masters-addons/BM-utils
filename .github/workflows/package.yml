@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        game_version: [ 'classic', 'mists', 'retail' ]
+        game_version: [ 'classic', 'wrath', 'mists', 'retail' ]
 
 
     steps:
