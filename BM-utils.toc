@@ -1,4 +1,4 @@
-## Interface: 110200, 50500, 40401, 30300, 11507
+## Interface: 120107, 50504, 40401, 30300, 20506, 16001, 11509
 ## Version: @project-version@
 ## Author: datagutten
 ## Title: Lib: Beast Masters utilities
