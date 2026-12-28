@@ -1,5 +1,5 @@
 ---@class BMUtils
-local lib = _G.LibStub:NewLibrary("BMUtils", 0)
+local lib = _G.LibStub:NewLibrary("BMUtils", 1)
 if not lib then
     -- luacov: disable
     return --Check if addon is loaded
@@ -121,8 +121,8 @@ end
 --- Localization safe method to cast spells
 --- @param spellId number The ID of the spell to cast
 function lib.CastSpellById(spellId)
-    local spellName = _G.GetSpellInfo(spellId)
-    return _G.CastSpellByName(spellName)
+    local info =_G.C_Spell.GetSpellInfo(spellId)
+    return _G.CastSpellByName(info["name"])
 end
 
 function lib.getGameShortName()
