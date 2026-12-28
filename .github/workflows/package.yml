@@ -44,7 +44,7 @@ jobs:
         run: luacheck addon --no-self
 
       - name: Build the addon
-        uses: BigWigsMods/packager@v2.4.3
+        uses: BigWigsMods/packager@v2.7.0
         with:
           args: -g ${{ matrix.game_version }} -z -d
 
@@ -111,7 +111,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: WoW Packager
-        uses: BigWigsMods/packager@v2.4.3
+        uses: BigWigsMods/packager@v2.7.0
 
       - uses: actions/upload-artifact@v7
         with:
